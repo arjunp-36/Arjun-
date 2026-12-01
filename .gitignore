@@ -1,0 +1,29 @@
+# ── OS / system files ─────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Windows raw photo file (original WhatsApp copy, not needed in repo) ──
+WhatsApp Image*
+
+# ── Editor / IDE ──────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Node / package managers (if added later) ──────────────────
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# ── Build output (if a build tool is added later) ─────────────
+dist/
+build/
+.cache/
+
+# ── Environment files ─────────────────────────────────────────
+.env
+.env.local
+.env*.local
