@@ -1,22 +1,22 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
-<meta name="description" content="Arjun P — Computer Science Engineering student, developer and technology enthusiast."/>
+<meta name="description" content="Arjun P â€” Computer Science Engineering student, developer and technology enthusiast."/>
 <meta name="keywords" content="Arjun P, CSE, developer, portfolio, Python, HTML, CSS, PESITM"/>
 <meta name="author" content="Arjun P"/>
-<meta property="og:title" content="Arjun P — Developer Portfolio"/>
+<meta property="og:title" content="Arjun P â€” Developer Portfolio"/>
 <meta property="og:description" content="Building Ideas Into Reality. CSE student at PESITM Shivamogga."/>
 <meta property="og:type" content="website"/>
-<title>Arjun P — Developer Portfolio</title>
+<title>Arjun P â€” Developer Portfolio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet"/>
 <style>
-/* ═══════════════════════════════════════════════════════════
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    DESIGN TOKENS
-═══════════════════════════════════════════════════════════ */
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 :root{
   --bg:      #0A0818;
   --bg1:     #110E26;
@@ -56,9 +56,9 @@
   --rL:22px;
 }
 
-/* ═══════════════════════════════════════════════════════════
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    RESET
-═══════════════════════════════════════════════════════════ */
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;font-size:16px}
 body{font-family:var(--sans);background:var(--bg);color:var(--t1);line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased}
@@ -70,9 +70,9 @@ ul{list-style:none}
 ::-webkit-scrollbar-track{background:var(--bg)}
 ::-webkit-scrollbar-thumb{background:var(--purple);border-radius:99px}
 
-/* ═══════════════════════════════════════════════════════════
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    LOADER
-═══════════════════════════════════════════════════════════ */
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 #loader{
   position:fixed;inset:0;background:var(--bg);z-index:9999;
   display:flex;align-items:center;justify-content:center;flex-direction:column;gap:20px;
@@ -84,9 +84,9 @@ ul{list-style:none}
 .ld-fill{height:100%;background:var(--gH);border-radius:2px;width:0;animation:ld-ani 1.4s var(--ease) forwards}
 @keyframes ld-ani{to{width:100%}}
 
-/* ═══════════════════════════════════════════════════════════
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    CUSTOM CURSOR
-═══════════════════════════════════════════════════════════ */
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 @media(pointer:fine){*,*::before,*::after{cursor:none!important}}
 #crs-dot,#crs-ring{
   position:fixed;top:0;left:0;border-radius:50%;pointer-events:none;
@@ -107,26 +107,26 @@ ul{list-style:none}
 @media(pointer:coarse){#crs-dot,#crs-ring{display:none!important}}
 @media(prefers-reduced-motion:reduce){#crs-dot,#crs-ring{display:none!important};*,*::before,*::after{cursor:auto!important}}
 
-/* ═══════════════════════════════════════════════════════════
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    PARTICLES
-═══════════════════════════════════════════════════════════ */
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 #cvs{position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.5}
 
-/* ═══════════════════════════════════════════════════════════
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    SPOTLIGHT
-═══════════════════════════════════════════════════════════ */
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 #spot{position:fixed;inset:0;pointer-events:none;z-index:1;
       background:radial-gradient(600px circle at 50% 50%,rgba(139,92,246,.04),transparent 70%)}
 
-/* ═══════════════════════════════════════════════════════════
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    SCROLL-PROGRESS BAR
-═══════════════════════════════════════════════════════════ */
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 #spb{position:fixed;top:0;left:0;height:2px;width:0;z-index:9000;
      background:var(--gH);box-shadow:0 0 8px rgba(139,92,246,.5)}
 
-/* ═══════════════════════════════════════════════════════════
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    BACKGROUND ORBS
-═══════════════════════════════════════════════════════════ */
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 body::after{
   content:'';position:fixed;inset:0;pointer-events:none;z-index:0;
   background:
@@ -144,9 +144,9 @@ body::before{
   background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 
-/* ═══════════════════════════════════════════════════════════
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    UTILITY
-═══════════════════════════════════════════════════════════ */
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 .container{max-width:1100px;margin:0 auto;padding:0 28px;position:relative;z-index:2}
 .section{padding:112px 0;position:relative;z-index:2}
 .s-divider{width:100%;height:1px;background:linear-gradient(90deg,transparent,var(--border) 30%,var(--border) 70%,transparent);position:relative;z-index:2}
@@ -158,7 +158,7 @@ body::before{
 /* gradient text */
 .gt{background:var(--gH);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
 
-/* ── Glass card ── */
+/* â”€â”€ Glass card â”€â”€ */
 .glass{
   background:var(--surface);border:1px solid var(--border);border-radius:var(--rL);
   backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
@@ -168,7 +168,7 @@ body::before{
 }
 .glass:hover{border-color:var(--borderH);background:var(--surH);box-shadow:0 0 32px rgba(139,92,246,.1)}
 
-/* ── Buttons ── */
+/* â”€â”€ Buttons â”€â”€ */
 .btn{
   display:inline-flex;align-items:center;gap:9px;padding:13px 26px;border-radius:10px;
   font-size:.85rem;font-weight:600;border:none;font-family:var(--sans);
@@ -182,17 +182,17 @@ body::before{
 .btn-outline:hover{background:rgba(139,92,246,.18);border-color:var(--purple);color:#fff;transform:translateY(-2px);box-shadow:0 4px 20px rgba(139,92,246,.2)}
 .btn svg{flex-shrink:0;width:15px;height:15px}
 
-/* ── Reveal ── */
+/* â”€â”€ Reveal â”€â”€ */
 .reveal{opacity:0;transform:translateY(32px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
 .reveal.in{opacity:1;transform:translateY(0)}
 .d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
 
-/* ── 3D tilt ── */
+/* â”€â”€ 3D tilt â”€â”€ */
 .tilt-card{transform-style:preserve-3d;transition:transform .15s var(--ease),box-shadow var(--t) var(--ease)}
 
-/* ═══════════════════════════════════════════════════════════
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    NAVIGATION
-═══════════════════════════════════════════════════════════ */
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 #navbar{position:fixed;top:0;left:0;right:0;z-index:1000;padding:0 28px;transition:all var(--t) var(--ease)}
 #navbar.scrolled{background:rgba(10,8,24,.88);border-bottom:1px solid rgba(139,92,246,.2);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px)}
 .nav-inner{max-width:1100px;margin:0 auto;height:66px;display:flex;align-items:center;justify-content:space-between}
@@ -215,9 +215,9 @@ body::before{
 .nav-mobile a{font-size:1.6rem;font-weight:700;color:var(--t2);transition:color .2s}
 .nav-mobile a:hover{color:var(--lav)}
 
-/* ═══════════════════════════════════════════════════════════
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    HERO
-═══════════════════════════════════════════════════════════ */
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 #hero{min-height:100vh;display:flex;align-items:center;position:relative;overflow:hidden;padding-top:66px;perspective:1200px}
 
 /* dot-grid */
@@ -290,9 +290,9 @@ body::before{
 .t-cursor{display:inline-block;width:7px;height:14px;background:var(--cyan);vertical-align:middle;animation:blink 1s step-end infinite}
 @keyframes blink{0%,100%{opacity:1}50%{opacity:0}}
 
-/* ═══════════════════════════════════════════════════════════
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    ABOUT
-═══════════════════════════════════════════════════════════ */
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 #about{background:linear-gradient(to bottom,var(--bg),var(--bg1) 60%,var(--bg))}
 .about-layout{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
 .about-text p{color:var(--t2);line-height:1.85;font-size:.95rem;margin-bottom:20px}
@@ -318,9 +318,9 @@ body::before{
 .edu-row-label{color:var(--t2)}.edu-row-val{font-weight:700}
 .edu-row-val.accent-val{background:var(--gH);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
 
-/* ═══════════════════════════════════════════════════════════
-   SKILLS — 3D tilt cards
-═══════════════════════════════════════════════════════════ */
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+   SKILLS â€” 3D tilt cards
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 #skills{background:var(--bg)}
 #skills .skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 .skill-category{padding:28px}
@@ -333,9 +333,9 @@ body::before{
 .skill-icon{width:34px;height:34px;border-radius:8px;background:rgba(139,92,246,.14);border:1px solid rgba(139,92,246,.25);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:.72rem;font-weight:700;font-family:var(--mono);color:var(--lav);position:relative;z-index:1}
 .skill-name{font-size:.88rem;font-weight:500;position:relative;z-index:1}
 
-/* ═══════════════════════════════════════════════════════════
-   PROJECTS — premium 3D cards
-═══════════════════════════════════════════════════════════ */
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+   PROJECTS â€” premium 3D cards
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 #projects{background:linear-gradient(to bottom,var(--bg),var(--bg2) 50%,var(--bg1))}
 #projects .projects-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
 .project-card{padding:32px;display:flex;flex-direction:column;gap:20px;position:relative;overflow:hidden;border-radius:var(--rL);transform-style:preserve-3d}
@@ -355,9 +355,9 @@ body::before{
 .project-illustration{border-radius:10px;background:rgba(59,130,246,.05);border:1px solid rgba(59,130,246,.18);padding:20px;display:flex;flex-direction:column;align-items:center;gap:16px}
 .circuit-visual{width:100%;max-width:240px}
 
-/* ═══════════════════════════════════════════════════════════
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    CERTIFICATIONS
-═══════════════════════════════════════════════════════════ */
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 #certifications{background:var(--bg1)}
 #certifications .cert-wrapper{max-width:520px}
 .cert-card{padding:34px;display:flex;align-items:flex-start;gap:24px;position:relative;overflow:hidden;border-radius:var(--rL)}
@@ -368,9 +368,9 @@ body::before{
 .cert-issuer{font-family:var(--mono);font-size:.8rem;margin-bottom:10px;background:var(--gH);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
 .cert-desc{color:var(--t2);font-size:.85rem;line-height:1.65}
 
-/* ═══════════════════════════════════════════════════════════
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    SOFT SKILLS & LANGUAGES
-═══════════════════════════════════════════════════════════ */
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 #soft{background:linear-gradient(to bottom,var(--bg),var(--bg1));padding-bottom:0}
 #soft .soft-grid{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:start}
 .soft-skills-list{display:grid;grid-template-columns:1fr 1fr;gap:14px}
@@ -385,9 +385,9 @@ body::before{
 .lang-name{font-weight:700;font-size:.9rem}
 .lang-level{font-family:var(--mono);font-size:.72rem;color:var(--t2);margin-top:2px}
 
-/* ═══════════════════════════════════════════════════════════
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    CONTACT
-═══════════════════════════════════════════════════════════ */
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 #contact{background:var(--bg1);padding-bottom:112px}
 .contact-layout{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:start}
 .contact-items{display:flex;flex-direction:column;gap:14px;margin-bottom:28px}
@@ -412,9 +412,9 @@ body::before{
 .form-submit{width:100%;justify-content:center;margin-top:4px}
 .form-success{display:none;margin-top:14px;padding:13px;border-radius:8px;background:rgba(34,197,94,.07);border:1px solid rgba(34,197,94,.22);color:#22c55e;font-size:.85rem;text-align:center}
 
-/* ═══════════════════════════════════════════════════════════
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    FOOTER
-═══════════════════════════════════════════════════════════ */
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 footer{border-top:1px solid rgba(139,92,246,.14);padding:38px 28px;background:var(--bg);position:relative;z-index:2}
 .footer-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:18px}
 .footer-left{font-size:.8rem;color:var(--t2)}
@@ -428,9 +428,9 @@ footer{border-top:1px solid rgba(139,92,246,.14);padding:38px 28px;background:va
 #back-to-top:hover{background:rgba(139,92,246,.35);border-color:var(--purple);color:#fff;transform:translateY(-3px);box-shadow:0 8px 24px rgba(139,92,246,.3)}
 #back-to-top svg{width:17px;height:17px}
 
-/* ═══════════════════════════════════════════════════════════
+/* â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
    RESPONSIVE
-═══════════════════════════════════════════════════════════ */
+â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• */
 @media(max-width:1024px){#skills .skills-grid{grid-template-columns:1fr 1fr};.hero-layout{grid-template-columns:1fr;gap:52px};.hero-right{max-width:460px}}
 @media(max-width:860px){.about-layout,.contact-layout,.soft-grid{grid-template-columns:1fr};#projects .projects-grid{grid-template-columns:1fr};.nav-links{display:none};.nav-hamburger{display:flex}}
 @media(max-width:600px){.section{padding:80px 0};#skills .skills-grid{grid-template-columns:1fr};.soft-skills-list{grid-template-columns:1fr};.hero-actions{gap:10px};.footer-inner{flex-direction:column;align-items:flex-start};.stats{grid-template-columns:1fr 1fr}}
@@ -457,7 +457,7 @@ footer{border-top:1px solid rgba(139,92,246,.14);padding:38px 28px;background:va
 <!-- Particle canvas -->
 <canvas id="cvs" aria-hidden="true"></canvas>
 
-<!-- ═══ NAVIGATION ═══ -->
+<!-- â•â•â• NAVIGATION â•â•â• -->
 <nav id="navbar" role="navigation" aria-label="Main navigation">
   <div class="nav-inner">
     <a href="#hero" class="nav-logo">&lt;<span>arjun</span> /&gt;</a>
@@ -482,7 +482,7 @@ footer{border-top:1px solid rgba(139,92,246,.14);padding:38px 28px;background:va
   <a href="#contact" class="mobile-link">Contact</a>
 </nav>
 
-<!-- ═══ HERO ═══ -->
+<!-- â•â•â• HERO â•â•â• -->
 <section id="hero" aria-label="Introduction">
   <div class="hero-glow hero-glow-1"></div>
   <div class="hero-glow hero-glow-2"></div>
@@ -505,7 +505,7 @@ footer{border-top:1px solid rgba(139,92,246,.14);padding:38px 28px;background:va
           Available for Internships &amp; Opportunities
         </div>
 
-        <p class="hero-eyebrow" style="animation:fi .8s .05s var(--ease) both">— Hello, World.</p>
+        <p class="hero-eyebrow" style="animation:fi .8s .05s var(--ease) both">â€” Hello, World.</p>
 
         <h1 class="hero-name" style="animation:fi .8s .2s var(--ease) both">
           <span class="gt">Arjun P</span>
@@ -549,7 +549,7 @@ footer{border-top:1px solid rgba(139,92,246,.14);padding:38px 28px;background:va
       <div class="hero-right">
         <div class="profile-ring" role="img" aria-label="Profile photo of Arjun P">
           <div class="profile-gap"></div>
-          <img class="profile-img" src="public/images/profile.jpg" alt="Arjun P — CSE Student" draggable="false"/>
+          <img class="profile-img" src="profile.jpg" alt="Arjun P â€” CSE Student" draggable="false"/>
         </div>
 
         <div class="hero-terminal" aria-hidden="true">
@@ -560,7 +560,7 @@ footer{border-top:1px solid rgba(139,92,246,.14);padding:38px 28px;background:va
             <span class="terminal-title">arjun@portfolio ~</span>
           </div>
           <div class="terminal-body">
-            <div><span class="t-prompt">❯</span> <span class="t-cmd">cat about.json</span></div>
+            <div><span class="t-prompt">â¯</span> <span class="t-cmd">cat about.json</span></div>
             <div>&nbsp;</div>
             <div>{</div>
             <div>&nbsp;&nbsp;<span class="t-key">"name"</span>: <span class="t-str">"Arjun P"</span>,</div>
@@ -572,7 +572,7 @@ footer{border-top:1px solid rgba(139,92,246,.14);padding:38px 28px;background:va
             <div>&nbsp;&nbsp;<span class="t-key">"status"</span>: <span class="t-str">"building"</span></div>
             <div>}</div>
             <div>&nbsp;</div>
-            <div><span class="t-prompt">❯</span> <span class="t-cursor"></span></div>
+            <div><span class="t-prompt">â¯</span> <span class="t-cursor"></span></div>
           </div>
         </div>
       </div>
@@ -583,7 +583,7 @@ footer{border-top:1px solid rgba(139,92,246,.14);padding:38px 28px;background:va
 
 <div class="s-divider"></div>
 
-<!-- ═══ ABOUT ═══ -->
+<!-- â•â•â• ABOUT â•â•â• -->
 <section id="about" class="section" aria-label="About me">
   <div class="container">
     <span class="tag reveal">Who I Am</span>
@@ -623,7 +623,7 @@ footer{border-top:1px solid rgba(139,92,246,.14);padding:38px 28px;background:va
             </div>
             <div>
               <div class="edu-name">PESITM, Shivamogga</div>
-              <div class="edu-sub">B.E. — Computer Science &amp; Engineering</div>
+              <div class="edu-sub">B.E. â€” Computer Science &amp; Engineering</div>
             </div>
           </div>
           <div class="edu-row"><span class="edu-row-label">University</span><span class="edu-row-val">VTU</span></div>
@@ -638,7 +638,7 @@ footer{border-top:1px solid rgba(139,92,246,.14);padding:38px 28px;background:va
 
 <div class="s-divider"></div>
 
-<!-- ═══ SKILLS ═══ -->
+<!-- â•â•â• SKILLS â•â•â• -->
 <section id="skills" class="section" aria-label="Technical skills">
   <div class="container">
     <span class="tag reveal">What I Work With</span>
@@ -676,7 +676,7 @@ footer{border-top:1px solid rgba(139,92,246,.14);padding:38px 28px;background:va
 
 <div class="s-divider"></div>
 
-<!-- ═══ PROJECTS ═══ -->
+<!-- â•â•â• PROJECTS â•â•â• -->
 <section id="projects" class="section" aria-label="Featured projects">
   <div class="container">
     <span class="tag reveal">What I've Built</span>
@@ -688,7 +688,7 @@ footer{border-top:1px solid rgba(139,92,246,.14);padding:38px 28px;background:va
       <div class="glass project-card reveal tilt-card">
         <div class="project-number">PROJECT 01</div>
         <h3 class="project-title">NGO Community Portal</h3>
-        <p class="project-desc">A web-based platform connecting donors with community needs posted by an NGO — enabling transparent, categorised giving and meaningful impact visibility.</p>
+        <p class="project-desc">A web-based platform connecting donors with community needs posted by an NGO â€” enabling transparent, categorised giving and meaningful impact visibility.</p>
         <ul class="project-features">
           <li>Donor registration and login</li>
           <li>Donation categories and tracking</li>
@@ -748,7 +748,7 @@ footer{border-top:1px solid rgba(139,92,246,.14);padding:38px 28px;background:va
           <li>Arduino micro-controller core</li>
           <li>LDR sensor for ambient light detection</li>
           <li>Solar panel power supply</li>
-          <li>Automatic ON/OFF — no manual operation</li>
+          <li>Automatic ON/OFF â€” no manual operation</li>
         </ul>
         <div class="project-tech">
           <span class="tech-tag">Arduino</span>
@@ -762,7 +762,7 @@ footer{border-top:1px solid rgba(139,92,246,.14);padding:38px 28px;background:va
 
 <div class="s-divider"></div>
 
-<!-- ═══ CERTIFICATIONS ═══ -->
+<!-- â•â•â• CERTIFICATIONS â•â•â• -->
 <section id="certifications" class="section" aria-label="Certifications">
   <div class="container">
     <span class="tag reveal">Credentials</span>
@@ -784,7 +784,7 @@ footer{border-top:1px solid rgba(139,92,246,.14);padding:38px 28px;background:va
 
 <div class="s-divider"></div>
 
-<!-- ═══ SOFT SKILLS & LANGUAGES ═══ -->
+<!-- â•â•â• SOFT SKILLS & LANGUAGES â•â•â• -->
 <section id="soft" class="section" aria-label="Soft skills and languages">
   <div class="container">
     <div class="soft-grid">
@@ -814,9 +814,9 @@ footer{border-top:1px solid rgba(139,92,246,.14);padding:38px 28px;background:va
         <span class="tag reveal">I Speak</span>
         <h2 class="h2 reveal d1" style="margin-bottom:32px">Languages.</h2>
         <div class="lang-list">
-          <div class="glass lang-item reveal"><div class="lang-flag">🇬🇧</div><div><div class="lang-name">English</div><div class="lang-level">Proficient</div></div></div>
-          <div class="glass lang-item reveal d1"><div class="lang-flag">🇮🇳</div><div><div class="lang-name">Kannada</div><div class="lang-level">Native</div></div></div>
-          <div class="glass lang-item reveal d2"><div class="lang-flag">🇮🇳</div><div><div class="lang-name">Hindi</div><div class="lang-level">Conversational</div></div></div>
+          <div class="glass lang-item reveal"><div class="lang-flag">ðŸ‡¬ðŸ‡§</div><div><div class="lang-name">English</div><div class="lang-level">Proficient</div></div></div>
+          <div class="glass lang-item reveal d1"><div class="lang-flag">ðŸ‡®ðŸ‡³</div><div><div class="lang-name">Kannada</div><div class="lang-level">Native</div></div></div>
+          <div class="glass lang-item reveal d2"><div class="lang-flag">ðŸ‡®ðŸ‡³</div><div><div class="lang-name">Hindi</div><div class="lang-level">Conversational</div></div></div>
         </div>
       </div>
     </div>
@@ -825,7 +825,7 @@ footer{border-top:1px solid rgba(139,92,246,.14);padding:38px 28px;background:va
 
 <div class="s-divider"></div>
 
-<!-- ═══ CONTACT ═══ -->
+<!-- â•â•â• CONTACT â•â•â• -->
 <section id="contact" class="section" aria-label="Contact">
   <div class="container">
     <span class="tag reveal">Get In Touch</span>
@@ -889,17 +889,17 @@ footer{border-top:1px solid rgba(139,92,246,.14);padding:38px 28px;background:va
             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" width="15" height="15"><path stroke-linecap="round" stroke-linejoin="round" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/></svg>
             Send Message
           </button>
-          <div class="form-success" id="form-success" role="alert">✓ Opening your email client…</div>
+          <div class="form-success" id="form-success" role="alert">âœ“ Opening your email clientâ€¦</div>
         </form>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ═══ FOOTER ═══ -->
+<!-- â•â•â• FOOTER â•â•â• -->
 <footer role="contentinfo">
   <div class="footer-inner">
-    <div class="footer-left">Designed &amp; Built by <span>Arjun P</span> &nbsp;·&nbsp; &copy; <span id="year"></span> All rights reserved.</div>
+    <div class="footer-left">Designed &amp; Built by <span>Arjun P</span> &nbsp;Â·&nbsp; &copy; <span id="year"></span> All rights reserved.</div>
     <div class="footer-right">
       <a href="https://github.com/arjunsrb36" target="_blank" rel="noopener noreferrer" class="footer-icon" aria-label="GitHub">
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.335-1.755-1.335-1.755-1.087-.744.083-.729.083-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12z"/></svg>
@@ -918,19 +918,19 @@ footer{border-top:1px solid rgba(139,92,246,.14);padding:38px 28px;background:va
   <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7"/></svg>
 </button>
 
-<!-- ═══ JAVASCRIPT ═══ -->
+<!-- â•â•â• JAVASCRIPT â•â•â• -->
 <script>
 'use strict';
 
-/* ── Loader ─────────────────────────────────────────────── */
+/* â”€â”€ Loader â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 window.addEventListener('load', function(){
   setTimeout(function(){ document.getElementById('loader').classList.add('gone'); }, 1600);
 });
 
-/* ── Year ───────────────────────────────────────────────── */
+/* â”€â”€ Year â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 document.getElementById('year').textContent = new Date().getFullYear();
 
-/* ── Particles ──────────────────────────────────────────── */
+/* â”€â”€ Particles â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 (function(){
   var cv=document.getElementById('cvs'), cx=cv.getContext('2d'), W, H, pts;
   function resize(){ W=cv.width=window.innerWidth; H=cv.height=window.innerHeight; }
@@ -955,13 +955,13 @@ document.getElementById('year').textContent = new Date().getFullYear();
   init(); draw();
 })();
 
-/* ── Spotlight ──────────────────────────────────────────── */
+/* â”€â”€ Spotlight â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 var spot = document.getElementById('spot');
 document.addEventListener('mousemove', function(e){
   spot.style.background='radial-gradient(600px circle at '+e.clientX+'px '+e.clientY+'px,rgba(139,92,246,.045),transparent 70%)';
 },{passive:true});
 
-/* ── Custom cursor ──────────────────────────────────────── */
+/* â”€â”€ Custom cursor â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 (function(){
   if(window.matchMedia('(pointer:coarse)').matches) return;
   if(window.matchMedia('(prefers-reduced-motion:reduce)').matches) return;
@@ -984,7 +984,7 @@ document.addEventListener('mousemove', function(e){
   window.addEventListener('unload',function(){ cancelAnimationFrame(rafId); },{once:true});
 })();
 
-/* ── Scroll progress + navbar + back-to-top ────────────── */
+/* â”€â”€ Scroll progress + navbar + back-to-top â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 var nav=document.getElementById('navbar'), btt=document.getElementById('back-to-top'), spb=document.getElementById('spb');
 window.addEventListener('scroll',function(){
   var y=window.scrollY, max=document.documentElement.scrollHeight-window.innerHeight;
@@ -994,7 +994,7 @@ window.addEventListener('scroll',function(){
 },{passive:true});
 btt.addEventListener('click',function(){ window.scrollTo({top:0,behavior:'smooth'}); });
 
-/* ── Hamburger ──────────────────────────────────────────── */
+/* â”€â”€ Hamburger â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 var ham=document.getElementById('hamburger'), mob=document.getElementById('mobile-menu');
 ham.addEventListener('click',function(){
   var open=mob.classList.toggle('open'); ham.classList.toggle('open',open);
@@ -1004,7 +1004,7 @@ document.querySelectorAll('.mobile-link').forEach(function(a){
   a.addEventListener('click',function(){ mob.classList.remove('open'); ham.classList.remove('open'); ham.setAttribute('aria-expanded','false'); document.body.style.overflow=''; });
 });
 
-/* ── Active nav on scroll ───────────────────────────────── */
+/* â”€â”€ Active nav on scroll â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 var navAs=document.querySelectorAll('.nav-links a'), secs=document.querySelectorAll('section[id]');
 new IntersectionObserver(function(entries){
   entries.forEach(function(e){ if(e.isIntersecting){ var id=e.target.id; navAs.forEach(function(a){ a.classList.toggle('active',a.getAttribute('href')==='#'+id); }); } });
@@ -1018,13 +1018,13 @@ var secObs=new IntersectionObserver(function(entries){
 },{rootMargin:'-45% 0px -50% 0px'});
 secs.forEach(function(s){ secObs.observe(s); });
 
-/* ── Scroll reveal ──────────────────────────────────────── */
+/* â”€â”€ Scroll reveal â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 var revObs=new IntersectionObserver(function(entries,obs){
   entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); obs.unobserve(e.target); } });
 },{threshold:.08,rootMargin:'0px 0px -40px 0px'});
 document.querySelectorAll('.reveal').forEach(function(el){ revObs.observe(el); });
 
-/* ── 3D tilt on cards ───────────────────────────────────── */
+/* â”€â”€ 3D tilt on cards â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 document.querySelectorAll('.tilt-card').forEach(function(card){
   card.addEventListener('mousemove',function(e){
     var r=card.getBoundingClientRect(), x=(e.clientX-r.left)/r.width-.5, y=(e.clientY-r.top)/r.height-.5;
@@ -1035,7 +1035,7 @@ document.querySelectorAll('.tilt-card').forEach(function(card){
   });
 });
 
-/* ── Mouse parallax on hero floating shapes ─────────────── */
+/* â”€â”€ Mouse parallax on hero floating shapes â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 var shapes=document.querySelectorAll('.h3d');
 document.addEventListener('mousemove',function(e){
   var cx=window.innerWidth/2, cy=window.innerHeight/2;
@@ -1046,13 +1046,13 @@ document.addEventListener('mousemove',function(e){
   });
 },{passive:true,once:false});
 
-/* ── Resume download ────────────────────────────────────── */
+/* â”€â”€ Resume download â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 var dlUrl='https://drive.google.com/uc?export=download&id=1uVJ_NwvVGQ68RL58gcwIJuez775vFQ8s';
 document.querySelectorAll('#btn-download-resume').forEach(function(btn){
   btn.addEventListener('click',function(e){ e.preventDefault(); window.open(dlUrl,'_blank','noopener,noreferrer'); });
 });
 
-/* ── Contact form ───────────────────────────────────────── */
+/* â”€â”€ Contact form â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 document.getElementById('contact-form').addEventListener('submit',function(e){
   e.preventDefault();
   var n=document.getElementById('form-name').value.trim();
